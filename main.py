@@ -348,6 +348,7 @@ def main():
     output_dir.mkdir(parents=True, exist_ok=True)
     output_path = output_dir / "entry.png"
     
+    # Seed 42 chosen for deterministic, charming output (thinking_revised: improved)
     draw_robot_baker(str(output_path), seed=42)
     
     # Verify
